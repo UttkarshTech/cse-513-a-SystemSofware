@@ -1,0 +1,7 @@
+This line was written before running the program.
+Hello from fd (dup)
+Hello from dup fd (dup)
+Hello from fd (dup2)
+Hello from dup2 fd (dup2)
+Hello from fd (fcntl)
+Hello from dup fd (fcntl)
